@@ -1,0 +1,1 @@
+We can use this wiki to jot down technical details, questions, and take meeting minutes.
