@@ -1,0 +1,17 @@
+We created a rough sketch of the codebase the prior weekend, but there are still questions and concerns we should address:
+
+* Packages have inter-dependencies (e.g. speech speed will require the speech-to-text package _and_ the voice intensity package -- the latter would be used to determine what counts as a pause)
+    * We could address this by defining a hierarchical relationship between packages or by having packages define classes and their instances could freely interact with each other (I prefer the latter)
+* What defines how packages interact?
+    * We could define higher-level "controller" classes that direct operations -- this might also remove the need for packages to interact with each other
+* Do we want to have a traditional server/client implementation?
+    * The alternative is hosting on something like Firebase and using cloud functions
+    * Flask is customizable, but Django offers a lot on installation, like authentication and database migrations
+    * Could we write the front-end using React?
+        * We could also have the back-end offer an API and the front-end separately builds on Netlify -- this way, it'll be easier to build them in parallel and independently
+* We'll also have to think about how we're doing version control for everything machine learning-related
+* We'll have to discuss dev-prod parity (specifically, how things might change on a remote host) so it doesn't bite us later on
+    * We can use Docker for a developer environment to match up to how production builds, and we'd all have the benefit of not encountering problems of people being unable to install certain packages
+* Since this is a multi-month project, unit testing is crucial
+    * The project already offers the ability to do this type of testing
+    * Do we want any other types of testing?
