@@ -1,3 +1,4 @@
+### Prior to Meeting
 We created a rough sketch of the codebase the prior weekend, but there are still questions and concerns we should address:
 
 * Packages have inter-dependencies (e.g. speech speed will require the speech-to-text package _and_ the voice intensity package -- the latter would be used to determine what counts as a pause)
@@ -16,3 +17,10 @@ We created a rough sketch of the codebase the prior weekend, but there are still
     * The project already offers the ability to do this type of testing
     * Do we want any other types of testing?
 * Taran would prefer everybody in the group develop in Linux, since he has experience deploying on the OS, and it's what servers typically use. The Docker image currently in the repo is based on Linux, so everybody is free to continue using Windows if they use it
+
+### Meeting Conclusion
+* Packages define classes and instances may interact with each other as directed by controller classes
+* Flask as a server
+* No resolution reached regarding whether we're separating our front-end and back-end architectures (Taran is leaning toward separation, but will defer decision until we need to work on the GUI
+* Team agrees to use Docker and support Linux as the production environment
+* Majority feel that testing is unnecessary
