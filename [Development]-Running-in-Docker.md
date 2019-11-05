@@ -1,6 +1,6 @@
 After installing [Docker for Windows](https://docs.docker.com/toolbox/), you'll have access to the Docker Quickstart Terminal. Open it and go to your project directory.
 
-To build a new image,
+Go to the project directory and build a new image,
 
 $ `docker build -t the-creation-station:latest .`
 
