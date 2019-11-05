@@ -24,3 +24,4 @@ We created a rough sketch of the codebase the prior weekend, but there are still
 * No resolution reached regarding whether we're separating our front-end and back-end architectures (Taran is leaning toward separation, but will defer decision until we need to work on the GUI
 * Team agrees to use Docker and support Linux as the production environment
 * Majority feel that testing is unnecessary
+* Additional work will need to be done to investigate how we're splitting up gesture recognition into smaller tasks
