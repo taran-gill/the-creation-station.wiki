@@ -1,15 +1,17 @@
-After installing [Docker for Windows](https://docs.docker.com/toolbox/), you'll have access to the Docker Quickstart Terminal. Open it and go to your project directory.
+After installing [Docker for Windows](https://docs.docker.com/toolbox/), you'll have access to the Docker Quickstart Terminal.
 
-Go to the project directory and build a new image,
+Clone this project into `c:/Users/Public` on Windows (placing it anywhere else disables live reloading).
 
-$ `docker build -t the-creation-station:latest .`
+Open the Quickstart Terminal and change into the cloned directory (at the root, where the docker-compose.yml file is located).
 
-To run the image,
+Build a new system (server and client) with the following command:
 
-$ `docker run --rm the-creation-station:latest <enter your command here>`
+$ `docker-compose up --build`
 
-For example,
+On Linux/Mac, you can go to `localhost:5000` and `localhost:3000` to access the server and client, respectively.
 
-$ `docker run --rm the-creation-station:latest python src/packages/audio_intensity/audio_intensity.py`
+On Windows, you need to use your Docker Machine's IP. To do this, type the following command into the command prompt:
 
-Note that you'll have to rebuild the image again (using the same command above) to record your code changes.
+$ `docker-machine ip`
+
+Use the address displayed in lieu of localhost.
